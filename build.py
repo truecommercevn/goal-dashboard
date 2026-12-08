@@ -51,6 +51,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--goals', required=True); ap.add_argument('--emps', required=True)
     ap.add_argument('--access', default=None)
+    ap.add_argument('--review', default=None, help='annual review export (default: inputs/review.xlsx if present)')
     ap.add_argument('--out', default='site'); ap.add_argument('--api', default='api')
     ap.add_argument('--state', default='state/roster.json'); ap.add_argument('--report', default='report/roster_changes.md')
     ap.add_argument('--frame-ancestors', default='https://*.sharepoint.com')
@@ -61,6 +62,12 @@ def main():
     DATA, ORG, issues, *_ = bd.build(a.goals, a.emps, cfg)
     assert len(DATA['emps']) > 0 and len(DATA['goals']) > 0, 'no Vietnam goals found - wrong file?'
     meta = {'updated': data_date(a.goals)}
+    REV = None
+    rp = a.review or ('inputs/review.xlsx' if os.path.exists('inputs/review.xlsx') else None)
+    if rp:
+        import build_review as br
+        REV = br.build_review(rp, a.goals, a.emps, cfg)
+        print('review:', len(REV[1]), 'Vietnam employees; exported', REV[0]['exported'])
 
     # 1) the page: ONE html, no data inside
     for d in (a.out, a.api):
@@ -72,8 +79,14 @@ def main():
     os.makedirs(os.path.join(a.api, 'data'))
     def put(key, heads_set, ht):
         d, o = subset(DATA, ORG, heads_set)
-        json.dump({'DATA': d, 'ORG': o, 'HEAD_TITLE': ht, 'META': meta}, open(os.path.join(a.api, 'data', key + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-        print(key, len(d['emps']), 'employees', len(d['goals']), 'goals')
+        payload = {'DATA': d, 'ORG': o, 'HEAD_TITLE': ht, 'META': meta}
+        if REV:                                   # annual review tab: a Dept Head only gets his own team, master gets everyone
+            rm, remps = REV
+            mine = [e for e in remps if heads_set is None or e['slt'] in heads_set]
+            payload['REVIEW'] = {'META': dict(rm, slt=[h for h in rm['slt'] if heads_set is None or h in heads_set], sltid={k: v for k, v in rm['sltid'].items() if heads_set is None or k in heads_set}),
+                                 'EMPS': mine}
+        json.dump(payload, open(os.path.join(a.api, 'data', key + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        print(key, len(d['emps']), 'employees', len(d['goals']), 'goals', ('| review: %d employees' % len(payload['REVIEW']['EMPS'])) if REV else '')
     put('master', None, HT)
     access = {}
     for h in cfg:

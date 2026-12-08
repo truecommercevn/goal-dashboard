@@ -73,7 +73,12 @@ def main():
     acc = next((x for x in children(h, gd, env('GOALS_FOLDER', 'Goal Dashboard')) if x['name'].lower() == 'dashboard access.xlsx'), None)
     if not acc: sys.exit('Dashboard Access.xlsx not found in the goals folder')
 
-    fp = f"{goals['name']}|{goals.get('eTag')}|{emp['name']}|{emp.get('eTag')}|{acc.get('eTag')}"
+    # optional: the annual review export from Quantum (any name like "2026 End of Year Performance Review*.xlsx"; newest modified wins)
+    revs = [x for x in children(h, gd, env('GOALS_FOLDER', 'Goal Dashboard'))
+            if re.fullmatch(r'\d{4} .*Performance Review.*\.xlsx', x['name'], re.I) and not x['name'].startswith('~$')]
+    rev = max(revs, key=lambda x: x.get('lastModifiedDateTime', '')) if revs else None
+
+    fp = f"{goals['name']}|{goals.get('eTag')}|{emp['name']}|{emp.get('eTag')}|{acc.get('eTag')}|{rev['name'] + '|' + str(rev.get('eTag')) if rev else 'no-review'}"
     old = open('state/fingerprint.txt').read().strip() if os.path.exists('state/fingerprint.txt') else ''
     changed = fp != old or os.environ.get('FORCE') == 'true'
     print('goals file :', goals['name'], '| employee file:', emp['name'], '| changed' if changed else '| unchanged', file=sys.stderr)
@@ -82,9 +87,12 @@ def main():
         download(h, gd, goals, f"inputs/{goals['name']}")
         download(h, ed, emp, 'inputs/employees.xlsx')
         download(h, gd, acc, 'inputs/access.xlsx')
+        if rev:
+            download(h, gd, rev, 'inputs/review.xlsx')
+            print('review file:', rev['name'], file=sys.stderr)
         json.dump({'clientId': env('CLIENT_ID'), 'tenantId': env('TENANT_ID')}, open('inputs/auth.json', 'w'))   # public ids, not secrets
         open('state/fingerprint.txt', 'w').write(fp)
-        json.dump({'goals': goals['name']}, open('inputs/names.json', 'w'))
+        json.dump({'goals': goals['name'], 'review': rev['name'] if rev else None}, open('inputs/names.json', 'w'))
     print('changed=' + ('true' if changed else 'false'))
 
 

@@ -341,6 +341,127 @@
   @media (max-width:600px){ header.top .top-row{flex-direction:column;} }
 
   header.top .upd{margin:4px 0 0; font-size:11.5px; color:var(--light); opacity:.85; font-weight:600;}
+/*RV-CSS*/
+#panel-rev select, #panel-rev input.s{font:inherit;font-size:12.5px;border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:#fff;color:var(--dark);max-width:230px}
+#panel-rev label.ck{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--muted);cursor:pointer}
+#panel-rev .kscroll{overflow-x:auto;margin-bottom:14px;padding-bottom:2px}
+#panel-rev .kg{display:flex;gap:10px;min-width:980px}
+#panel-rev .gp{display:flex;gap:8px;padding:8px;border-radius:16px;border:1px solid transparent;border-top-width:3px}
+#panel-rev .gp .kt{flex:1;min-width:0;background:rgba(255,255,255,.85);border-radius:11px;padding:9px 11px}
+#panel-rev .g1{flex:4;background:#EAF5FB;border-color:var(--light);border-top-color:var(--shine)}
+#panel-rev .g2{flex:3;background:#EEF0F8;border-color:#D5DAEE;border-top-color:var(--bold)}
+#panel-rev .g3{flex:1.1;background:#FFF6E0;border-color:#FFE2A3;border-top-color:var(--star)}
+#panel-rev .kt small{display:block;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+#panel-rev .kt b{display:block;font-family:Syne,sans-serif;font-weight:500;font-size:26px;line-height:1.2}
+#panel-rev .kt span{display:block;font-size:11px;color:var(--muted)}
+#panel-rev .rvc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+#panel-rev .rvc h2{font-family:Syne,sans-serif;font-weight:500;font-size:18px;margin:0 0 3px}
+#panel-rev .rvc .rvsub{color:var(--muted);font-size:12.5px;margin:0 0 10px}
+#panel-rev .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+#panel-rev .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+#panel-rev .seg button{border:0;background:none;font:inherit;font-weight:800;font-size:12px;padding:7px 14px;cursor:pointer;color:var(--muted)}
+#panel-rev .seg button.on{background:var(--brand);color:#fff}
+#panel-rev .funnel{display:flex;height:30px;border-radius:10px;overflow:hidden;margin:6px 0}
+#panel-rev .funnel div{display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;overflow:hidden}
+#panel-rev .leg{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+#panel-rev .leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+#panel-rev .tw{overflow-x:auto}
+#panel-rev table{width:100%;border-collapse:collapse}
+#panel-rev th{text-align:left;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 9px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none;background:#fff}
+#panel-rev td{padding:8px 9px;border-bottom:1px solid #EEF5F9;vertical-align:middle}
+#panel-rev td.n, #panel-rev th.n{text-align:right;font-variant-numeric:tabular-nums}
+#panel-rev tr.slt td{background:#EAF5FB;font-weight:800;border-bottom:1px solid var(--light)}
+#panel-rev tr.mg td:first-child{padding-left:34px}
+#panel-rev tr.mg:hover td, #panel-rev tr.er:hover td{background:var(--soft)}
+#panel-rev tr.er{cursor:pointer}
+#panel-rev .ch{cursor:pointer;display:inline-block;width:18px;color:var(--brand)}
+#panel-rev a.lk{color:var(--brand);font-weight:800;cursor:pointer;text-decoration:none}
+#panel-rev a.lk:hover{text-decoration:underline}
+#panel-rev .pb{display:flex;align-items:center;gap:8px;min-width:120px}
+#panel-rev .pb div{flex:1;height:8px;border-radius:6px;background:#D6E8F2;overflow:hidden}
+#panel-rev .pb div i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--shine))}
+#panel-rev .pb span{font-weight:800;font-size:12px;width:36px;text-align:right}
+#panel-rev .chip{display:inline-block;border-radius:20px;padding:2px 9px;font-size:11px;font-weight:800;white-space:nowrap}
+#panel-rev .c-ns{background:#FDECEA;color:var(--red)}
+#panel-rev .c-st{background:#FFF3D6;color:#8A5A00}
+#panel-rev .c-sh{background:#DDF3E8;color:var(--green)}
+#panel-rev .c-bl{background:#E1F1FA;color:var(--bold)}
+#panel-rev .c-gy{background:#EEF2F5;color:var(--muted)}
+#panel-rev .rvsm{font-size:11.5px;color:var(--muted)}
+#panel-rev .rvn{background:#FFF8E6;border:1px solid #FFE2A3;border-radius:12px;padding:9px 14px;font-size:12.5px;color:#6B4B00;margin-bottom:12px}
+#panel-rev .rve{color:var(--muted);padding:24px;text-align:center}
+#panel-rev .fl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+#panel-rev .ov{position:fixed;inset:0;background:rgba(0,17,42,.55);z-index:60;display:none;align-items:flex-start;justify-content:center;padding:30px 14px;overflow:auto}
+#panel-rev .ov.on{display:flex}
+#panel-rev .md{background:#fff;border-radius:20px;width:min(1040px,100%);overflow:hidden;box-shadow:0 30px 70px rgba(0,17,42,.4)}
+#panel-rev .mh{padding:18px 22px;background:linear-gradient(135deg,var(--dark),var(--bold));color:#fff;position:relative}
+#panel-rev .mh h3{margin:0 0 4px;font-family:Syne,sans-serif;font-weight:500;font-size:22px}
+#panel-rev .mh p{margin:0;color:var(--light);font-size:12.5px}
+#panel-rev .mb{padding:16px 22px 22px}
+#panel-rev .sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+#panel-rev .sum div{border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-width:150px}
+#panel-rev .sum small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#panel-rev .sum b{font-size:18px}
+#panel-rev .sec{margin-top:18px}
+#panel-rev .sec h4{font-family:Syne,sans-serif;font-weight:500;font-size:16px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+#panel-rev .sec h4>span:first-child{background:var(--star);color:var(--dark);border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:12px;font-family:Manrope,sans-serif;font-weight:800}
+#panel-rev .cmp th{cursor:default;background:var(--soft)}
+#panel-rev .cmp td{vertical-align:top}
+#panel-rev .cmp .q{font-weight:700;width:34%}
+#panel-rev .cmp .q .pb, #panel-rev .cmp .q .rvsm, #panel-rev .cmp .q .chip{font-weight:400}
+#panel-rev .cmp .q .chip{font-weight:800}
+#panel-rev .cmp .cm{font-size:12.5px;color:#2B4258;line-height:1.45;margin-top:4px}
+#panel-rev .rt{display:inline-block;font-weight:800;font-size:15px}
+#panel-rev .dl2{font-size:11px;font-weight:800;border-radius:10px;padding:1px 7px;margin-left:6px}
+#panel-rev .up{background:#DDF3E8;color:var(--green)}
+#panel-rev .dn{background:#FDECEA;color:var(--red)}
+#panel-rev .eq{background:#EEF2F5;color:var(--muted)}
+#panel-rev .scale-legend{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:11.5px;color:var(--muted);margin:0 0 10px;padding:8px 12px;background:var(--soft);border-radius:8px;border:1px solid var(--light)}
+#panel-rev .scale-legend b{color:var(--dark)}
+#panel-rev .scale-legend span{display:inline-flex;align-items:center;gap:5px}
+#panel-rev .scale-legend i{display:inline-block;width:12px;height:12px;border-radius:50%}
+#panel-rev .gt{table-layout:fixed;min-width:760px}
+#panel-rev .gt th:nth-child(1){width:25%}
+#panel-rev .gt th:nth-child(2){width:9%}
+#panel-rev .gt th:nth-child(3){width:15%}
+#panel-rev .gt th:nth-child(4), #panel-rev .gt th:nth-child(5){width:25.5%}
+#panel-rev .gt td{word-break:break-word}
+#panel-rev .mb{overflow-x:auto}
+#panel-rev .gt thead th{background:var(--brand);color:#fff;cursor:default;font-size:11px}
+#panel-rev .gt td{vertical-align:top;border-bottom:1px solid var(--soft)}
+#panel-rev .gt td.num, #panel-rev .gt th.num{text-align:right}
+#panel-rev tr.goal-row{cursor:pointer}
+#panel-rev tr.goal-row td:first-child{font-weight:700}
+#panel-rev tr.goal-row td:first-child::before{content:"▸";color:var(--brand);margin-right:6px;display:inline-block;transition:transform .12s}
+#panel-rev tr.goal-row.open td:first-child::before{transform:rotate(90deg)}
+#panel-rev tr.goal-row:hover td{background:var(--soft)}
+#panel-rev tr.kr-detail>td{background:var(--soft);padding:10px 14px 12px 30px}
+#panel-rev .gmeta{font-size:12px;color:var(--muted);margin-bottom:8px}
+#panel-rev .krt{width:100%;margin:2px 0 8px}
+#panel-rev .krt td{border-bottom:1px solid #E3EEF4;font-size:12.5px;padding:6px 8px;white-space:pre-line}
+#panel-rev .krt td.num{white-space:nowrap;width:90px}
+#panel-rev .krt .kr-head td{font-size:11px;font-weight:800;color:var(--brand);text-transform:uppercase;letter-spacing:.3px;white-space:normal}
+#panel-rev .pill{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap}
+#panel-rev .pill.done{background:#E3F6ED;color:var(--green)}
+#panel-rev .pill.prog{background:#E1F3FC;color:var(--brand)}
+#panel-rev .pill.draft{background:#F0F0F0;color:#666}
+#panel-rev .heat{font-weight:700;text-align:center;border-radius:5px;padding:3px 8px;display:inline-block;min-width:56px}
+#panel-rev .band-tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;white-space:nowrap;font-weight:400}
+#panel-rev .band-tag i{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block}
+#panel-rev{--line:#DCEBF3;--muted:#4D6377;--red:#C0392B;--green:#1E8E5A;font-size:13.5px}
+#panel-rev th{position:static}
+#panel-rev .rvtop{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+#panel-rev .rvtop .asof{color:var(--muted);font-size:12.5px}
+#panel-rev .dl{display:flex;gap:10px;flex-wrap:wrap}#panel-rev .dl div{background:#fff;border:1px solid var(--light);border-radius:12px;padding:8px 14px;min-width:128px}
+#panel-rev .dl b{display:block;font-size:19px;font-family:'Syne',sans-serif}#panel-rev .dl small{color:var(--muted);font-size:11px}
+#panel-rev .rvbar{position:sticky;top:var(--rvtop,0px);z-index:20;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 0;background:var(--soft);border-bottom:1px solid var(--line);margin-bottom:12px}
+#panel-rev .rvtabs{display:flex;gap:4px;margin-right:auto}
+#panel-rev .rtab{border:0;background:none;font:inherit;font-weight:800;font-size:13px;color:var(--muted);padding:8px 16px;border-radius:999px;cursor:pointer}#panel-rev .rtab.on{background:var(--dark);color:#fff}
+#panel-rev .rvback{font:inherit;font-weight:800;font-size:12.5px;border:1px solid var(--brand);color:var(--brand);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer}#panel-rev .rvback:hover{background:var(--brand);color:#fff}
+#panel-rev .sec h4>span:first-child{background:var(--star);color:var(--dark);border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:12px;font-family:'Manrope',sans-serif;font-weight:800}
+#panel-rev .sec h4 .avg{margin-left:auto;font-family:'Manrope',sans-serif;font-size:12px;font-weight:400;color:var(--muted)}#panel-rev .sec h4 .avg b{color:var(--dark)}
+#panel-rev .x{position:absolute;right:16px;top:14px;background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:17px}
+/*RV-CSS-END*/
 </style>
 </head>
 <body>
@@ -352,6 +473,7 @@
   <nav class="tabs">
     <button class="tab-btn active" data-tab="dept">By Dept Head</button>
     <button class="tab-btn" data-tab="emp">By Employee</button>
+    <button class="tab-btn" data-tab="rev" id="tab-rev" style="display:none">Annual Review</button>
   </nav>
 </header>
 <main>
@@ -378,6 +500,12 @@
         <table id="emp-table"><thead id="emp-head-row"></thead><tbody id="emp-body"></tbody></table>
       </div>
     </div>
+  </section>
+  <section class="panel" id="panel-rev"><!--RV-PANEL-->
+    <div class="rvtop"><div class="asof" id="rv-asof"></div><div class="dl" id="rv-dl"></div></div>
+    <div class="rvbar"><div class="rvtabs" id="rv-tabs"></div><input class="s" id="rv-q" type="search" placeholder="Search employee name"></div>
+    <div id="rv-main"></div>
+    <div class="ov" id="rv-ov" onclick="if(event.target===this)rvCloseM()"><div class="md"><div class="mh"><button class="x" onclick="rvCloseM()">×</button><h3 id="rv-mt"></h3><p id="rv-ms"></p></div><div class="mb" id="rv-mb"></div></div></div>
   </section>
 </main>
 <div class="modal-overlay" id="modal-overlay">
@@ -742,6 +870,125 @@ overlay.addEventListener('click',e=>{if(e.target===overlay) closeModal();});
 document.getElementById('modal-close').addEventListener('click',closeModal);
 document.addEventListener('keydown',e=>{if(e.key==='Escape') closeModal();});
 
+//RV-JS
+// ---- Annual Review tab (data: REVIEW = {META, EMPS}, only present after the review export is in the SharePoint folder) ----
+(function(){
+if(typeof REVIEW==='undefined'||!REVIEW||!REVIEW.EMPS||!REVIEW.EMPS.length) return;
+const D=REVIEW.EMPS, META=REVIEW.META||{};
+const $=id=>document.getElementById(id), esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SLT_ID=META.sltid||{}, RV_OTHER='Other';
+const SLTS=[...(META.slt||[]).filter(s=>D.some(x=>x.slt===s)), ...(D.some(x=>x.slt===RV_OTHER)?[RV_OTHER]:[])];
+const SINGLE_SLT=SLTS.length===1;
+const sltLabel=s=>s===RV_OTHER?'Others (not under any Dept Head)':s;
+const PERF=['','Does Not Meet','Sometimes Meets','Meets','Exceeds','Significantly Exceeds'], VAL=['','Developing','Building','Performing','Exceeding','Leading'];
+const ST={'Not Started':['Not started','c-ns'],'Started':['In progress','c-st'],'Shared':['Shared','c-sh']};
+const CAUSE={newhire:['New hire','c-bl','Hired on or after '+META.cut+' - goals not expected'],noadd:['No goals in review','c-ns','Performance goal exists but was not added to the review'],notperf:['No goals in review','c-ns','Has goals but not marked Performance'],none:['No goals in review','c-ns','No goal entered in Quantum']};
+let back=null,tab='over',sortK='ns',sortD=-1,esk='slt',esd=1,exp={},F={slt:'',mgr:'',st:'',goal:''};
+const days=d=>Math.ceil((new Date(d+'T23:59:59')-new Date())/864e5);
+$('rv-asof').textContent=(META.cycle||'Annual review')+' · data exported '+META.exported+' · launched '+META.launch+', closes '+META.close;
+$('rv-dl').innerHTML=[['2026-12-31','Employees due','Dec 31'],['2027-01-18','Managers due','Jan 18'],['2027-02-01','Cycle closes','Feb 1']].map(x=>{const n=days(x[0]);return `<div><b>${n>0?n+' days':'Passed'}</b><small>${x[1]} · ${x[2]}</small></div>`}).join('');
+$('rv-tabs').innerHTML=[['over','Overview'],['emp','Employees']].map(t=>`<button class="rtab" data-t="${t[0]}">${t[1]}</button>`).join('');
+$('rv-tabs').onclick=e=>{if(e.target.dataset.t){tab=e.target.dataset.t;back=null;render()}};
+$('rv-q').oninput=()=>render();
+const cnt=(a,f)=>a.filter(f).length,pct=(a,b)=>b?Math.round(100*a/b):0,chip=(t,c,ti)=>`<span class="chip ${c}" ${ti?`title="${esc(ti)}"`:''}>${t}</span>`;
+const num=v=>{const n=parseFloat(v);return isNaN(n)?null:n},mean=a=>{a=a.filter(v=>v!=null);return a.length?a.reduce((s,v)=>s+v,0)/a.length:null},f2=v=>v==null?'-':v.toFixed(2);
+function secs(x,i){const gs=mean(x.gl.map(g=>num(g[i]))),vs=mean(x.qa.slice(0,5).map(r=>num(r[i]))),os=mean(x.qa.slice(5).map(r=>num(r[i])));return{g:gs,v:vs,o:os,all:mean([gs,vs,os])}}
+D.forEach(x=>{x._s=secs(x,1);x._m=secs(x,3)});
+const mgrOf=x=>x.im?{n:x.im,i:x.mi}:null, mkey=m=>m?(m.i||m.n):'';
+const mname=(m,slt)=>m.i&&m.i===SLT_ID[slt]?'Reports directly to '+slt:m.n;
+function base(){const q=$('rv-q').value.trim().toLowerCase();return D.filter(x=>!q||x.n.toLowerCase().includes(q))}
+function stats(v){const n=v.length,sh=cnt(v,x=>x.s==='Shared'),st=cnt(v,x=>x.s==='Started');return{n,as:mean(v.map(x=>x._s.all)),am:mean(v.map(x=>x._m.all)),sh,st,ns:n-sh-st,p:pct(sh,n),mg:cnt(v,x=>x.fs==='Shared'),nh:cnt(v,x=>x.cause==='newhire'),ng:cnt(v,x=>x.cause&&x.cause!=='newhire')}}
+function kpis(a){const s=stats(a),k=(l,v,sub,col)=>`<div class="kt"><small>${l}</small><b${col?` style="color:${col}"`:''}>${v}</b><span>${sub}</span></div>`;
+return `<div class="kscroll"><div class="kg">
+<div class="gp g1">${k('Invited',s.n,'employees')}${k('Shared',s.sh,s.p+'% of '+s.n,'#1E8E5A')}${k('In progress',s.st,'not shared yet','#8A5A00')}${k('Not started',s.ns,pct(s.ns,s.n)+'% need a nudge','#C0392B')}</div>
+<div class="gp g2">${k('Manager done',s.mg,pct(s.mg,s.n)+'% · feeds incentive')}${k('Avg self',f2(s.as),'goals, values, overall')}${k('Avg manager',s.am==null?'<span style="font-size:17px;color:#4D6377">Pending</span>':f2(s.am),s.mg+' reviews shared')}</div>
+<div class="gp g3">${k('No goals',s.ng+s.nh,s.nh+' new hire · '+s.ng+' to fix','#8A5A00')}</div></div></div>`}
+function funnel(a){const s=stats(a),n=s.n||1,sg=(v,c,l)=>v?`<div style="width:${100*v/n}%;background:${c}" title="${l}: ${v}">${100*v/n>6?v:''}</div>`:'';
+return `<div class="funnel">${sg(s.sh,'#1E8E5A','Shared')}${sg(s.st,'#E9A100','In progress')}${sg(s.ns,'#C0392B','Not started')}</div><div class="leg"><span><i style="background:#1E8E5A"></i>Shared ${s.sh}</span><span><i style="background:#E9A100"></i>In progress ${s.st}</span><span><i style="background:#C0392B"></i>Not started ${s.ns}</span></div>`}
+/* a manager row counts only the people who report straight to that manager */
+function hier(a){const out=SLTS.map(s=>({slt:s,v:a.filter(x=>x.slt===s),m:{}}));
+out.forEach(g=>g.v.forEach(x=>{const m=mgrOf(x);if(!m)return;const k=mkey(m);(g.m[k]=g.m[k]||{n:mname(m,g.slt),v:[]}).v.push(x)}));return out}
+const cmpf=k=>(x,y)=>{const a=x[k],b=y[k];return sortD*(((a==null?-1:a)>(b==null?-1:b))-((a==null?-1:a)<(b==null?-1:b)))}
+function overTable(a){const rows=hier(a).filter(g=>g.v.length).map(g=>({...stats(g.v),name:g.slt,g}));
+rows.sort((x,y)=>x.name===RV_OTHER?1:y.name===RV_OTHER?-1:sortK==='name'?sortD*x.name.localeCompare(y.name):cmpf(sortK)(x,y));
+const th=(k,l,c)=>`<th class="${c||''}" onclick="rvSrt('${k}')">${l}${sortK===k?(sortD<0?' ▼':' ▲'):''}</th>`;
+let h=`<div class="tw"><table><thead><tr>${th('name','Dept Head / manager')}${th('n','Team','n')}${th('sh','Shared','n')}${th('st','In progress','n')}${th('ns','Not started','n')}${th('p','% shared')}${th('mg','Mgr done','n')}${th('as','Avg self','n')}${th('am','Avg mgr','n')}${th('nh','New hire','n')}${th('ng','No goals','n')}</tr></thead><tbody>`;
+const cells=s=>`<td class="n">${s.n}</td><td class="n">${s.sh}</td><td class="n">${s.st}</td><td class="n" style="${s.ns?'color:#C0392B;font-weight:800':''}">${s.ns}</td><td><div class="pb"><div><i style="width:${s.p}%"></i></div><span>${s.p}%</span></div></td><td class="n">${s.mg}</td><td class="n">${f2(s.as)}</td><td class="n">${s.am==null?'-':f2(s.am)}</td><td class="n">${s.nh||'-'}</td><td class="n" style="${s.ng?'color:#C0392B;font-weight:800':''}">${s.ng||'-'}</td>`;
+rows.forEach(r=>{const open=exp[r.name]!==false,ms=Object.entries(r.g.m).map(([k,m])=>({...stats(m.v),name:m.n,key:k}));
+ms.sort((x,y)=>sortK==='name'?sortD*x.name.localeCompare(y.name):cmpf(sortK)(x,y)||y.n-x.n);
+h+=`<tr class="slt"><td><span class="ch" data-s="${esc(r.name)}" onclick="rvTg(this.dataset.s)">${open?'▾':'▸'}</span><a class="lk" data-s="${esc(r.name)}" onclick="rvGoEmp(this.dataset.s,'')">${esc(sltLabel(r.name))}</a> <span class="rvsm">${ms.length} managers</span></td>${cells(r)}</tr>`;
+if(open)ms.forEach(m=>{h+=`<tr class="mg"><td><a class="lk" data-s="${esc(r.name)}" data-m="${esc(m.key)}" onclick="rvGoEmp(this.dataset.s,this.dataset.m)">${esc(m.name)}</a></td>${cells(m)}</tr>`})});
+return h+'</tbody></table></div>'}
+function tg(s){exp[s]=exp[s]===false;render()}function srt(k){if(sortK===k)sortD*=-1;else{sortK=k;sortD=k==='name'?1:-1}render()}
+function goEmp(s,m){back={tab:tab,y:window.scrollY,F:{...F}};F.slt=s;F.mgr=m;F.st='';F.goal='';tab='emp';render();window.scrollTo(0,0)}
+function goBack(){if(!back)return;const b=back;back=null;tab=b.tab;Object.assign(F,b.F);render();window.scrollTo(0,b.y)}
+function render(){document.querySelectorAll('#panel-rev .rtab').forEach(t=>t.classList.toggle('on',t.dataset.t===tab));const a=base(),mm=$('rv-main');
+if(!a.length){mm.innerHTML='<div class="rve">No employees match.</div>';return}
+if(tab==='over')mm.innerHTML=kpis(a)+`<div class="rvc"><h2>Self-review progress</h2><p class="rvsub">All people in this view.</p>${funnel(a)}</div>
+<div class="rvc"><h2>${SINGLE_SLT?'By manager':'By Dept Head and manager'}</h2><p class="rvsub">Dept Head rows count the whole branch. Manager rows count only their direct reports. Click a name to open the employees; click a column header to sort.</p>${overTable(a)}
+<p class="rvsm" style="margin:10px 0 0">A Dept Head is not counted in his own team. <b>Others</b> = employees not under any Dept Head.</p></div>`;
+else mm.innerHTML=empView(a)}
+function empView(a){let v=a.filter(x=>(!F.slt||x.slt===F.slt));
+const mg={};v.forEach(x=>{const m=mgrOf(x);if(m)mg[mkey(m)]=mname(m,x.slt)});
+if(F.mgr&&!mg[F.mgr])F.mgr='';
+if(F.mgr)v=v.filter(x=>mkey(mgrOf(x))===F.mgr);
+if(F.st)v=v.filter(x=>x.s===F.st);
+if(F.goal)v=v.filter(x=>F.goal==='any'?!!x.cause:F.goal==='newhire'?x.cause==='newhire':F.goal==='fix'?(x.cause&&x.cause!=='newhire'):!x.cause);
+const mn=x=>(mgrOf(x)||{n:''}).n;
+const key={slt:x=>SLTS.indexOf(x.slt),mgr:mn,n:x=>x.n,s:x=>x.s,fs:x=>x.fs,ng:x=>x.ng,as:x=>x._s.all||0,am:x=>x._m.all||0}[esk]||(x=>x.n);
+v=[...v].sort((x,y)=>{const a=key(x),b=key(y);let r=(a>b)-(a<b);if(!r&&esk==='slt')r=mn(x).localeCompare(mn(y));return esd*r||x.n.localeCompare(y.n)});
+const th=(k,l)=>`<th onclick="rvEsrt('${k}')">${l}${esk===k?(esd<0?' ▼':' ▲'):''}</th>`;
+const opt=(o,sel)=>o.map(x=>`<option value="${esc(x[0])}" ${x[0]===sel?'selected':''}>${esc(x[1])}</option>`).join('');
+const mopt=Object.entries(mg).sort((x,y)=>x[1].localeCompare(y[1]));
+return `${back?`<p style="margin:0 0 10px"><button class="rvback" onclick="rvBack()">← Back to ${back.tab==='over'?'Overview':'previous view'}</button></p>`:''}<div class="rvc"><div class="fl">${SINGLE_SLT?'':`<select onchange="rvSet('slt',this.value)">${opt([['','All Dept Heads'],...SLTS.map(s=>[s,sltLabel(s)])],F.slt)}</select>`}
+<select onchange="rvSet('mgr',this.value)">${opt([['','All managers'],...mopt],F.mgr)}</select>
+<select onchange="rvSet('st',this.value)">${opt([['','Any self-review status'],['Not Started','Not started'],['Started','In progress'],['Shared','Shared']],F.st)}</select>
+<select onchange="rvSet('goal',this.value)">${opt([['','Any goals'],['any','No goals (all)'],['newhire','No goals: new hire'],['fix','No goals: to fix'],['has','Has goals']],F.goal)}</select>
+<span class="rvsm" style="margin-left:auto"><b>${v.length}</b> employees · click a row for the review detail</span></div>
+<div class="tw"><table><thead><tr>${th('n','Employee')}${SINGLE_SLT?'':th('slt','Dept Head')}${th('mgr','Manager')}${th('s','Self-review')}${th('fs','Manager review')}${th('ng','Goals')}${th('as','Self avg')}${th('am','Manager avg')}</tr></thead><tbody>`+
+v.map(x=>`<tr class="er" onclick="rvOpen('${x.id}')"><td><b>${esc(x.n)}</b><div class="rvsm">${esc(x.j)}</div></td>${SINGLE_SLT?'':`<td>${esc(x.slt)}</td>`}<td>${esc(mn(x))}</td><td>${chip(...ST[x.s])}${x.sd?`<div class="rvsm">${x.sd}</div>`:''}</td><td>${chip(...ST[x.fs])}</td><td>${x.cause?chip(...CAUSE[x.cause]):chip(x.ng+' goals','c-sh')}</td><td>${x._s.all==null?'<span class="rvsm">-</span>':`<b>${f2(x._s.all)}</b>`}</td><td>${x._m.all==null?`<span class="rvsm">${x.fs==='Shared'?'-':'Pending'}</span>`:`<b>${f2(x._m.all)}</b>`}</td></tr>`).join('')+'</tbody></table></div>'+(v.length?'':'<div class="rve">No employees match these filters.</div>')+'</div>'}
+function esrt(k){if(esk===k)esd*=-1;else{esk=k;esd=1}render()}
+const rl=(v,sc)=>v?`<span class="rt">${esc(v)}</span> <span class="rvsm">${sc[+v]||''}</span>`:'<span class="rvsm">-</span>';
+function delta(a,b){if(!a||!b)return '';const d=b-a;return `<span class="dl2 ${d>0?'up':d<0?'dn':'eq'}">${d>0?'+':''}${d}</span>`}
+function row(x,q,sv,sc,mv,mc,sc2){const pend=x.fs!=='Shared'&&!mv&&!mc;return `<tr><td class="q">${esc(q)}</td><td>${rl(sv,sc2)}${sc?`<div class="cm">${esc(sc)}</div>`:''}</td><td>${pend?'<span class="chip c-gy">Pending</span>':rl(mv,sc2)+delta(+sv,+mv)+(mc?`<div class="cm">${esc(mc)}</div>`:'')}</td></tr>`}
+const BANDS=[{l:'Under 25%',c:'#E4572E',i:'#fff'},{l:'25% – <50%',c:'#BFE0F3',i:'#00112A'},{l:'50% – <75%',c:'#7DBFE4',i:'#00112A'},{l:'75% – 100%',c:'#007DBB',i:'#fff'},{l:'Out of range (>100% or <0%)',c:'#002855',i:'#fff'}];
+const bIdx=p=>(p<0||p>100)?4:p<25?0:p<50?1:p<75?2:3, fmtG=p=>Number(p.toFixed(2)).toLocaleString('en-US')+'%';
+const heat=p=>{const b=BANDS[bIdx(p)];return `<span class="heat" style="background:${b.c};color:${b.i}">${fmtG(p)}</span>`};
+const spill=s=>`<span class="pill ${s==='Completed'?'done':s==='In Progress'?'prog':'draft'}">${esc(s||'-')}</span>`;
+function goalTable(x){const pend='<span class="chip c-gy">Pending</span>';
+let h=`<div class="scale-legend"><b>% complete scale:</b>${BANDS.map(b=>`<span><i style="background:${b.c}"></i>${b.l}</span>`).join('')}</div><table class="gt"><thead><tr><th>Goal</th><th>Status</th><th>% complete</th><th>Self-assessment</th><th>Manager assessment</th></tr></thead><tbody>`;
+x.gl.forEach((g,i)=>{const m=g[5]||{},p=m.pr==null?0:m.pr,mp=x.fs!=='Shared'&&!g[3]&&!g[4];
+h+=`<tr class="goal-row" onclick="this.classList.toggle('open');var d=document.getElementById('rvgd${i}');d.hidden=!d.hidden"><td>${esc(g[0])}${m.krs&&m.krs.length?` <span class="rvsm">· ${m.krs.length} KR</span>`:''}</td><td>${spill(m.st)}</td><td>${heat(p)}</td>
+<td>${rl(g[1],PERF)}${g[2]?`<div class="cm">${esc(g[2])}</div>`:''}</td><td>${mp?pend:rl(g[3],PERF)+delta(+g[1],+g[3])+(g[4]?`<div class="cm">${esc(g[4])}</div>`:'')}</td></tr>`;
+h+=`<tr class="kr-detail" id="rvgd${i}" hidden><td colspan="5"><div class="gmeta">${[m.tr&&m.tr!=='No Status'?m.tr:'',m.ty,m.due?'Due '+m.due:'',m.cc?m.cc+' check-ins'+(m.lc?', last '+m.lc:''):'',m.al?'Aligned to: '+m.al:''].filter(Boolean).map(esc).join(' · ')}</div>`+
+(m.krs&&m.krs.length?`<table class="krt"><tr class="kr-head"><td colspan="2">KR (sub-goals)</td></tr>`+m.krs.map(k=>`<tr class="kr-row"><td>${esc(k[0])}</td><td class="num">${heat(k[1])}</td></tr>`).join('')+'</table>':'<div class="rvsm">No key results on this goal.</div>')+
+(m.ds?`<details><summary class="rvsm" style="cursor:pointer">Goal description</summary><div class="cm" style="white-space:pre-line">${esc(m.ds)}</div></details>`:'')+`</td></tr>`});
+return h+'</tbody></table>'}
+function table(rows){return `<table class="cmp"><thead><tr><th>Item</th><th>Self-assessment</th><th>Manager assessment</th></tr></thead><tbody>${rows.join('')}</tbody></table>`}
+const avgLine=(x,k)=>`<span class="avg">Average: self <b>${f2(x._s[k])}</b> · manager <b>${x._m[k]==null?(x.fs==='Shared'?'-':'Pending'):f2(x._m[k])}</b></span>`;
+function openE(id){const x=D.find(e=>e.id===id);$('rv-mt').textContent=x.n;
+$('rv-ms').textContent=[x.j,x.dp,'Manager: '+x.im,'Dept Head: '+sltLabel(x.slt),x.hd?'Hired '+x.hd:''].filter(Boolean).join(' · ');
+const q=x.qa,vals=q.slice(0,5),ovr=q.slice(5);
+let h=`<div class="sum"><div><small>Self-review</small><b>${ST[x.s][0]}</b></div><div><small>Manager review</small><b>${ST[x.fs][0]}</b></div><div><small>Self average</small><b>${f2(x._s.all)}</b></div><div><small>Manager average</small><b>${x._m.all==null?(x.fs==='Shared'?'-':'Pending'):f2(x._m.all)}</b></div><div><small>Quantum overall score (self)</small><b>${x.rt||'-'}</b></div></div><div class="rvsm" style="margin:2px 0 0">Average = mean of the three section averages below (equal weight).</div>`;
+h+=`<div class="sec"><h4><span>1</span>Performance goals${avgLine(x,'g')}</h4>`;
+if(x.gl.length)h+=goalTable(x);
+else h+=`<div class="rvn" style="margin:0">${x.cause==='newhire'?'<b>New hire</b>: hired '+x.hd+', goals are not expected for this review.':'<b>No goals in the review.</b> '+esc((CAUSE[x.cause]||[0,0,''])[2])+'.'}</div>`;
+h+='</div>';
+if(!q.length)h+=`<div class="rvn" style="margin-top:14px">This employee has not started the values and overall sections yet.</div>`;
+else{h+=`<div class="sec"><h4><span>2</span>TrueCommerce corporate values${avgLine(x,'v')}</h4>${table(vals.map(r=>row(x,r[0],r[1],r[2],r[3],r[4],VAL)))}</div>`;
+h+=`<div class="sec"><h4><span>3</span>Overall annual performance${avgLine(x,'o')}</h4>${table(ovr.map(r=>row(x,r[0],r[1],r[2],r[3],r[4],PERF)))}</div>`}
+$('rv-mb').innerHTML=h;$('rv-ov').classList.add('on')}
+function closeM(){$('rv-ov').classList.remove('on')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+Object.assign(window,{rvTg:tg,rvSrt:srt,rvGoEmp:goEmp,rvEsrt:esrt,rvOpen:openE,rvCloseM:closeM,rvBack:goBack,rvSet:(k,v)=>{F[k]=v;if(k==='slt')F.mgr='';render()}});
+// show the tab, keep the sticky filter bar under the page header
+const btn=document.getElementById('tab-rev'); if(btn) btn.style.display='';
+const fixTop=()=>{const h=document.querySelector('header.top'); document.getElementById('panel-rev').style.setProperty('--rvtop',(h?h.offsetHeight:0)+'px')};
+fixTop(); window.addEventListener('resize',fixTop);
+render();
+})();
+
+//RV-JS-END
 // ---- tabs ----
 function showTab(t){
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b.dataset.tab===t));

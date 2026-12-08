@@ -6,7 +6,7 @@
 
 ## Luồng chạy
 1. Bạn upload `GoalsExport_YYYY-MM-DD.xlsx` vào SharePoint › People Insights Hub › Documents › Goal Dashboard.
-2. GitHub Action chạy **mỗi giờ (phút thứ 7)**. Nó lấy file Goals có **ngày mới nhất trong tên file** và file danh sách nhân viên (1 file cố định, cập nhật tại chỗ).
+2. GitHub Action chạy **mỗi giờ (phút thứ 7)**. Nó lấy file Goals có **ngày mới nhất trong tên file** và file danh sách nhân viên (chép bản mới nhất vào cùng folder Goal Dashboard, tên bắt đầu bằng `Danh sach nhan vien`; nếu có nhiều bản thì lấy bản sửa gần nhất).
 3. Nếu cả hai file không đổi so với lần trước → **dừng, không build/deploy**. Nếu có đổi → build lại, deploy lên Azure Static Web Apps, và ghi báo cáo thay đổi nhân sự vào tab Summary của lần chạy (và artifact `roster-changes`, giữ 30 ngày).
 4. Header dashboard hiện "Data updated: <ngày trong tên file>".
 Chạy tay ngay sau khi upload: Actions › Refresh Goal Dashboard › Run workflow (tick *force* nếu muốn build lại dù file không đổi).
@@ -46,3 +46,12 @@ pip install -r requirements.txt
 python build.py --goals GoalsExport_2026-11-10.xlsx --emps "Danh sach nhan vien - updated 09.06.2025.xlsx" --out site
 ```
 (trang `site/index.html` cần `/api/data` và đăng nhập của Azure nên chỉ chạy đầy đủ sau khi deploy; trên máy chỉ kiểm tra build chạy được).
+
+## Tab Annual Review (goal review cuối năm)
+Tab thứ ba trong chính Goal Dashboard, chỉ hiện khi có file review. Mỗi Dept Head chỉ thấy team của mình, master thấy tất cả (kèm nhóm "Others").
+- **File:** thả file export từ Quantum vào cùng folder `Goal Dashboard` trên SharePoint, tên dạng `2026 End of Year Performance Review*.xlsx` (không cần đổi tên; nếu có nhiều file thì lấy file sửa gần nhất, nên ghi đè file cũ). Dashboard vẫn cần `GoalsExport_*.xlsx` mới nhất (lấy % và key result của từng goal).
+- **Cách nhóm:** chỉ nhân viên Vietnam. Dept Head = người trong chuỗi quản lý khớp tên với sheet `Dept Heads` của `Dashboard Access.xlsx`; Dept Head không nằm trong team của chính mình. Manager = quản lý trực tiếp, chỉ đếm direct reports.
+- **Nội dung:** Overview (tiến độ, điểm trung bình self/manager, theo Dept Head và manager, có sort), Employees (lọc, sort, nút Back), popup từng nhân viên: Goals (kèm KR), Corporate Values, Overall; cột Self và Manager cạnh nhau.
+- **Không có goal:** "New hire" (vào làm trong 2 tháng trước ngày export, không cần goal) hoặc "No goals in review" (goal chưa đánh dấu Performance, chưa Add vào review, hoặc chưa có goal).
+- **Điểm manager:** hiện "Pending" cho tới khi manager Share trong Quantum; các cột F trong file export tự được đọc theo vị trí.
+- File mới: `build_review.py`. `fetch_graph.py` và `build.py` tự nhận file review, không cần đổi workflow hay biến GitHub.
