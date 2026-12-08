@@ -1026,7 +1026,7 @@ renderDept(); drawEmp();
     if (!r.ok) { msg('Could not load the data. Please reload.'); return; }
     const p = await r.json();
     const s = document.createElement('script');
-    s.textContent = 'const DATA = ' + JSON.stringify(p.DATA) + ';\nconst ORG = ' + JSON.stringify(p.ORG) + ';\nconst HEAD_TITLE = ' + JSON.stringify(p.HEAD_TITLE) + ';\nconst META = ' + JSON.stringify(p.META) + ';\n' + $('app-js').textContent;
+    s.textContent = Object.keys(p).map(k => 'const ' + k + ' = ' + JSON.stringify(p[k]) + ';\n').join('') + $('app-js').textContent;   // every key of the payload (DATA, ORG, HEAD_TITLE, META, REVIEW...) becomes a const
     document.body.appendChild(s);
     $('gate').remove();
   }
